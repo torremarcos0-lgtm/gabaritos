@@ -149,8 +149,10 @@ var CATALOGO_URL = "simulados/catalogo.json";
     var p = prova(selProva);
     if (p && t && p.ano && t.ano && p.ano !== t.ano) h += '<p class="tag alerta">Atenção: esta avaliação é do ' + esc(p.ano) + " e a turma é do " + esc(t.ano) + ".</p>";
     setTimeout(function () {
-      $("#sP") && ($("#sP").onchange = function () { selProva = this.value; atual = null; onchange(); });
-      $("#sT") && ($("#sT").onchange = function () {
+      // Cada aba tem seus próprios seletores: procura só na aba aberta (antes pegava os da aba Corrigir).
+      var sec = $("#aba-" + abaAtual) || document, sP = $("#sP", sec), sT = $("#sT", sec);
+      sP && (sP.onchange = function () { selProva = this.value; atual = null; onchange(); });
+      sT && (sT.onchange = function () {
         selTurma = this.value; atual = null;
         var tt = turma(selTurma), pp = prova(selProva);
         if (tt && tt.ano && pp && pp.ano && pp.ano !== tt.ano) { var m = provasOrdenadas().find(function (x) { return x.ano === tt.ano; }); if (m) selProva = m.id; }
