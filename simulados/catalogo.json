@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-17",
+ "atualizado": "2026-11-18",
  "simulados": [
   {
    "id": "rede-2026-11-06-4ano",
@@ -1010,6 +1010,199 @@
      "disc": "Matemática",
      "desc": "D19",
      "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+    }
+   ]
+  },
+  {
+   "id": "rede-2026-11-18-4ano-sim2",
+   "nome": "Simulado 2 (4º bimestre) - Português e Matemática",
+   "ano": "4º ano",
+   "data": "2026-11-18",
+   "versao": 1,
+   "alts": 4,
+   "folha": "compacta",
+   "pdf": "simulados/2026-11-18-4ano-simulado2.pdf",
+   "descricao": "2ª quinzena do 4º bimestre (apostila de 09 a 19/11/2026). 15 questões de Língua Portuguesa (lenda e conto popular, fato e opinião, advérbios, concordância e translineação) e 15 de Matemática (subtração com reserva, sistema monetário, frações, tabela e gráfico).",
+   "questoes": [
+    {
+     "gab": "C",
+     "disc": "Língua Portuguesa",
+     "desc": "D9",
+     "hab": "Identificar a finalidade de textos de diferentes gêneros."
+    },
+    {
+     "gab": "A",
+     "disc": "Língua Portuguesa",
+     "desc": "D1",
+     "hab": "Localizar informações explícitas em um texto."
+    },
+    {
+     "gab": "B",
+     "disc": "Língua Portuguesa",
+     "desc": "D4",
+     "hab": "Inferir uma informação implícita em um texto."
+    },
+    {
+     "gab": "D",
+     "disc": "Língua Portuguesa",
+     "desc": "D3",
+     "hab": "Inferir o sentido de uma palavra ou expressão."
+    },
+    {
+     "gab": "B",
+     "disc": "Língua Portuguesa",
+     "desc": "D7",
+     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+    },
+    {
+     "gab": "C",
+     "disc": "Língua Portuguesa",
+     "desc": "D12",
+     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+    },
+    {
+     "gab": "A",
+     "disc": "Língua Portuguesa",
+     "desc": "D12",
+     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+    },
+    {
+     "gab": "D",
+     "disc": "Língua Portuguesa",
+     "desc": "D11",
+     "hab": "Distinguir um fato da opinião relativa a esse fato."
+    },
+    {
+     "gab": "A",
+     "disc": "Língua Portuguesa",
+     "desc": "D14",
+     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+    },
+    {
+     "gab": "C",
+     "disc": "Língua Portuguesa",
+     "desc": "D7",
+     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+    },
+    {
+     "gab": "B",
+     "disc": "Língua Portuguesa",
+     "desc": "D12",
+     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+    },
+    {
+     "gab": "B",
+     "disc": "Língua Portuguesa",
+     "desc": "D11",
+     "hab": "Distinguir um fato da opinião relativa a esse fato."
+    },
+    {
+     "gab": "D",
+     "disc": "Língua Portuguesa",
+     "desc": "CV",
+     "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
+    },
+    {
+     "gab": "A",
+     "disc": "Língua Portuguesa",
+     "desc": "CV",
+     "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
+    },
+    {
+     "gab": "C",
+     "disc": "Língua Portuguesa",
+     "desc": "SIL",
+     "hab": "Separar corretamente as palavras no fim da linha (translineação) — GO-EF04LP."
+    },
+    {
+     "gab": "B",
+     "disc": "Matemática",
+     "desc": "D17",
+     "hab": "Calcular o resultado de uma adição ou subtração de números naturais."
+    },
+    {
+     "gab": "D",
+     "disc": "Matemática",
+     "desc": "D23",
+     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+    },
+    {
+     "gab": "A",
+     "disc": "Matemática",
+     "desc": "D23",
+     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+    },
+    {
+     "gab": "C",
+     "disc": "Matemática",
+     "desc": "D23",
+     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+    },
+    {
+     "gab": "B",
+     "disc": "Matemática",
+     "desc": "D24",
+     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+    },
+    {
+     "gab": "A",
+     "disc": "Matemática",
+     "desc": "D24",
+     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+    },
+    {
+     "gab": "D",
+     "disc": "Matemática",
+     "desc": "D24",
+     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+    },
+    {
+     "gab": "C",
+     "disc": "Matemática",
+     "desc": "D24",
+     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+    },
+    {
+     "gab": "B",
+     "disc": "Matemática",
+     "desc": "D21",
+     "hab": "Identificar diferentes representações de um mesmo número racional."
+    },
+    {
+     "gab": "A",
+     "disc": "Matemática",
+     "desc": "D19",
+     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+    },
+    {
+     "gab": "C",
+     "disc": "Matemática",
+     "desc": "D20",
+     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+    },
+    {
+     "gab": "D",
+     "disc": "Matemática",
+     "desc": "D18",
+     "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
+    },
+    {
+     "gab": "B",
+     "disc": "Matemática",
+     "desc": "D27",
+     "hab": "Ler informações e dados apresentados em tabelas."
+    },
+    {
+     "gab": "C",
+     "disc": "Matemática",
+     "desc": "D28",
+     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+    },
+    {
+     "gab": "D",
+     "disc": "Matemática",
+     "desc": "D24",
+     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
     }
    ]
   }
