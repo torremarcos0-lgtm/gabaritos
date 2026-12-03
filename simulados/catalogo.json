@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-18",
+ "atualizado": "2026-12-03",
  "simulados": [
   {
    "id": "rede-2026-11-06-4ano",
@@ -1203,6 +1203,225 @@
      "disc": "Matemática",
      "desc": "D24",
      "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+    }
+   ]
+  },
+  {
+   "id": "rede-2026-12-02-5ano-ciencias",
+   "nome": "Avaliação de Ciências - 4º bimestre",
+   "ano": "5º ano",
+   "data": "2026-12-02",
+   "versao": 1,
+   "alts": 4,
+   "folha": "compacta",
+   "pdf": "simulados/2026-12-02-5ano-ciencias.pdf",
+   "descricao": "Avaliação de Ciências do 4º bimestre para o 5º ano: propriedades dos materiais, estados físicos e ciclo da água, vegetação, água no corpo, uso consciente e coleta seletiva. 10 questões com figuras.",
+   "questoes": [
+    {
+     "gab": "B",
+     "disc": "Ciências",
+     "desc": "EF05CI01",
+     "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
+    },
+    {
+     "gab": "C",
+     "disc": "Ciências",
+     "desc": "EF05CI02-A",
+     "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
+    },
+    {
+     "gab": "A",
+     "disc": "Ciências",
+     "desc": "EF05CI01",
+     "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
+    },
+    {
+     "gab": "D",
+     "disc": "Ciências",
+     "desc": "EF05CI02-A",
+     "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
+    },
+    {
+     "gab": "A",
+     "disc": "Ciências",
+     "desc": "EF05CI03",
+     "hab": "Justificar a importância da cobertura vegetal para o ciclo da água, a conservação dos solos e dos cursos de água."
+    },
+    {
+     "gab": "B",
+     "disc": "Ciências",
+     "desc": "EF05CI02-B",
+     "hab": "Aplicar os conhecimentos sobre as mudanças de estado físico da água para explicar o ciclo hidrológico."
+    },
+    {
+     "gab": "B",
+     "disc": "Ciências",
+     "desc": "EF05CI02-D",
+     "hab": "Analisar as implicações do ciclo hidrológico na agricultura, no clima, na geração de energia elétrica e no provimento de água potável."
+    },
+    {
+     "gab": "C",
+     "disc": "Ciências",
+     "desc": "EF05CI17",
+     "hab": "Reconhecer que a água é indispensável à vida, estudando suas funções no organismo dos seres vivos."
+    },
+    {
+     "gab": "D",
+     "disc": "Ciências",
+     "desc": "EF05CI04",
+     "hab": "Identificar os principais usos da água e propor formas sustentáveis de utilização desse recurso."
+    },
+    {
+     "gab": "A",
+     "disc": "Ciências",
+     "desc": "EF05CI05-B",
+     "hab": "Reconhecer as formas de descarte, reutilização e reciclagem de materiais consumidos no dia a dia."
+    }
+   ]
+  },
+  {
+   "id": "rede-2026-12-03-5ano-geografia",
+   "nome": "Avaliação de Geografia - 4º bimestre",
+   "ano": "5º ano",
+   "data": "2026-12-03",
+   "versao": 1,
+   "alts": 4,
+   "folha": "compacta",
+   "pdf": "simulados/2026-12-03-5ano-geografia.pdf",
+   "descricao": "Avaliação de Geografia do 4º bimestre para o 5º ano: qualidade ambiental, bacias hidrográficas de Goiás, poluição da água, problemas socioambientais e órgãos responsáveis pela qualidade de vida. 10 questões.",
+   "questoes": [
+    {
+     "gab": "A",
+     "disc": "Geografia",
+     "desc": "EF05GE10-A",
+     "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
+    },
+    {
+     "gab": "B",
+     "disc": "Geografia",
+     "desc": "EF05GE10-A",
+     "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
+    },
+    {
+     "gab": "A",
+     "disc": "Geografia",
+     "desc": "EF05GE10-B",
+     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+    },
+    {
+     "gab": "B",
+     "disc": "Geografia",
+     "desc": "EF05GE10-B",
+     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+    },
+    {
+     "gab": "C",
+     "disc": "Geografia",
+     "desc": "EF05GE11-A",
+     "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
+    },
+    {
+     "gab": "D",
+     "disc": "Geografia",
+     "desc": "EF05GE10-B",
+     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+    },
+    {
+     "gab": "A",
+     "disc": "Geografia",
+     "desc": "EF05GE10-B",
+     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+    },
+    {
+     "gab": "C",
+     "disc": "Geografia",
+     "desc": "EF05GE11-B",
+     "hab": "Propor soluções, inclusive tecnológicas, para problemas socioambientais da comunidade."
+    },
+    {
+     "gab": "B",
+     "disc": "Geografia",
+     "desc": "EF05GE11-A",
+     "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
+    },
+    {
+     "gab": "D",
+     "disc": "Geografia",
+     "desc": "EF05GE12-A",
+     "hab": "Identificar órgãos do poder público, entidades da sociedade civil e da iniciativa privada que buscam melhorar a qualidade de vida."
+    }
+   ]
+  },
+  {
+   "id": "rede-2026-12-03-5ano-historia",
+   "nome": "Avaliação de História - 4º bimestre",
+   "ano": "5º ano",
+   "data": "2026-12-03",
+   "versao": 1,
+   "alts": 4,
+   "folha": "compacta",
+   "pdf": "simulados/2026-12-03-5ano-historia.pdf",
+   "descricao": "Avaliação de História do 4º bimestre para o 5º ano: patrimônios materiais e imateriais, Patrimônio Mundial da Humanidade, mudanças e permanências e a Cidade de Goiás. 10 questões.",
+   "questoes": [
+    {
+     "gab": "C",
+     "disc": "História",
+     "desc": "EF05HI10",
+     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+    },
+    {
+     "gab": "D",
+     "disc": "História",
+     "desc": "EF05HI10",
+     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+    },
+    {
+     "gab": "A",
+     "disc": "História",
+     "desc": "EF05HI10",
+     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+    },
+    {
+     "gab": "B",
+     "disc": "História",
+     "desc": "EF05HI10",
+     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+    },
+    {
+     "gab": "A",
+     "disc": "História",
+     "desc": "GO-EF05HI10-A",
+     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+    },
+    {
+     "gab": "D",
+     "disc": "História",
+     "desc": "GO-EF05HI10-A",
+     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+    },
+    {
+     "gab": "B",
+     "disc": "História",
+     "desc": "GO-EF05HI10-A",
+     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+    },
+    {
+     "gab": "A",
+     "disc": "História",
+     "desc": "GO-EF05HI10-B",
+     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
+    },
+    {
+     "gab": "B",
+     "disc": "História",
+     "desc": "GO-EF05HI10-B",
+     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
+    },
+    {
+     "gab": "C",
+     "disc": "História",
+     "desc": "GO-EF05HI10-B",
+     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
     }
    ]
   }
