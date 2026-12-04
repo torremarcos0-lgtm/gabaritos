@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-04",
  "simulados": [
   {
    "id": "rede-2026-11-06-4ano",
@@ -1207,15 +1207,15 @@
    ]
   },
   {
-   "id": "rede-2026-12-02-5ano-ciencias",
-   "nome": "Avaliação de Ciências - 4º bimestre",
+   "id": "rede-2026-12-04-5ano-cie-geo-hist",
+   "nome": "Avaliação 4º bimestre - Ciências, Geografia e História",
    "ano": "5º ano",
-   "data": "2026-12-02",
+   "data": "2026-12-04",
    "versao": 1,
    "alts": 4,
    "folha": "compacta",
-   "pdf": "simulados/2026-12-02-5ano-ciencias.pdf",
-   "descricao": "Avaliação de Ciências do 4º bimestre para o 5º ano: propriedades dos materiais, estados físicos e ciclo da água, vegetação, água no corpo, uso consciente e coleta seletiva. 10 questões com figuras.",
+   "pdf": "simulados/2026-12-04-5ano-cie-geo-hist.pdf",
+   "descricao": "Avaliação unificada do 4º bimestre para o 5º ano, com uma única folha de respostas: Ciências (questões 1 a 10), Geografia (11 a 20) e História (21 a 30). 30 questões.",
    "questoes": [
     {
      "gab": "B",
@@ -1276,20 +1276,7 @@
      "disc": "Ciências",
      "desc": "EF05CI05-B",
      "hab": "Reconhecer as formas de descarte, reutilização e reciclagem de materiais consumidos no dia a dia."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-12-03-5ano-geografia",
-   "nome": "Avaliação de Geografia - 4º bimestre",
-   "ano": "5º ano",
-   "data": "2026-12-03",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-12-03-5ano-geografia.pdf",
-   "descricao": "Avaliação de Geografia do 4º bimestre para o 5º ano: qualidade ambiental, bacias hidrográficas de Goiás, poluição da água, problemas socioambientais e órgãos responsáveis pela qualidade de vida. 10 questões.",
-   "questoes": [
+    },
     {
      "gab": "A",
      "disc": "Geografia",
@@ -1349,20 +1336,7 @@
      "disc": "Geografia",
      "desc": "EF05GE12-A",
      "hab": "Identificar órgãos do poder público, entidades da sociedade civil e da iniciativa privada que buscam melhorar a qualidade de vida."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-12-03-5ano-historia",
-   "nome": "Avaliação de História - 4º bimestre",
-   "ano": "5º ano",
-   "data": "2026-12-03",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-12-03-5ano-historia.pdf",
-   "descricao": "Avaliação de História do 4º bimestre para o 5º ano: patrimônios materiais e imateriais, Patrimônio Mundial da Humanidade, mudanças e permanências e a Cidade de Goiás. 10 questões.",
-   "questoes": [
+    },
     {
      "gab": "C",
      "disc": "História",
@@ -1425,5 +1399,10 @@
     }
    ]
   }
+ ],
+ "removidos": [
+  "rede-2026-12-02-5ano-ciencias",
+  "rede-2026-12-03-5ano-geografia",
+  "rede-2026-12-03-5ano-historia"
  ]
 }

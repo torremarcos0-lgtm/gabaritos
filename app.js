@@ -47,7 +47,7 @@ var CATALOGO = {
     D28: "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
   }
 };
-var ANOS = ["4º ano", "5º ano"];
+var ANOS = ["1º ano", "2º ano", "3º ano", "4º ano", "5º ano"];
 var CATALOGO_URL = "simulados/catalogo.json";
 
 (function () {
@@ -356,14 +356,27 @@ var CATALOGO_URL = "simulados/catalogo.json";
           if (mesmaEstrutura || !temResultados(local.id)) { Object.assign(local, dados); atual++; }
           else avisos.push(local.nome);
         });
+        // Simulados retirados pela rede (ex.: substituídos por uma versão unificada)
+        var removidos = 0, mantidos = [];
+        (cat.removidos || []).forEach(function (rid) {
+          var local = prova(rid);
+          if (!local || !local.rede) return;
+          if (temResultados(rid)) { mantidos.push(local.nome); return; }
+          D.provas = D.provas.filter(function (x) { return x !== local; });
+          Object.keys(D.resultados).forEach(function (k) { if (k.split("|")[0] === rid) delete D.resultados[k]; });
+          if (selProva === rid) selProva = "";
+          removidos++;
+        });
         D.config.ultimaSync = new Date().toISOString();
         salvar();
         var msg = [];
         if (novos) msg.push(novos + (novos > 1 ? " simulados novos" : " simulado novo"));
         if (atual) msg.push(atual + (atual > 1 ? " simulados atualizados" : " simulado atualizado"));
+        if (removidos) msg.push(removidos + (removidos > 1 ? " simulados retirados" : " simulado retirado"));
         if (msg.length) aviso("Rede: " + msg.join(" e ") + ".");
         else if (manual) aviso("Você já tem todos os simulados da rede.");
         if (avisos.length) aviso("Não foi possível atualizar " + avisos.join(", ") + ": já há correções com o formato antigo.", true);
+        if (mantidos.length) aviso("A rede retirou " + mantidos.join(", ") + ", mas ele foi mantido neste aparelho porque já tem correções.", true);
         if (msg.length || manual) RENDER[abaAtual]();
       })
       .catch(function () { sincronizando = false; if (manual) aviso("Sem conexão com a rede agora. Tente de novo mais tarde.", true); });

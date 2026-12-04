@@ -1,5 +1,5 @@
 /* Mantém o app funcionando sem internet e busca atualizações quando há conexão. */
-var CACHE = "gabaritos-v2.2";
+var CACHE = "gabaritos-v2.4";
 var BASE = ["./", "index.html", "app.js", "omr.js", "logo.js", "jspdf.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BASE); }).then(function () { return self.skipWaiting(); }));
