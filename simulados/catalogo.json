@@ -1,1661 +1,1914 @@
 {
- "atualizado": "2026-12-06",
- "simulados": [
-  {
-   "id": "rede-2026-11-06-4ano",
-   "nome": "Simulado 06/11/2026 - Português e Matemática",
-   "ano": "4º ano",
-   "data": "2026-11-06",
-   "versao": 2,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-11-06-4ano.pdf",
-   "descricao": "1ª quinzena do 4º bimestre. Prioriza os descritores que ficaram abaixo de 60% no simulado de 23/10: D12, D11, translineação, problemas de comparar (D19), D20, D23, D24, D27 e D28.",
-   "questoes": [
+  "atualizado": "2026-12-08",
+  "simulados": [
     {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
+      "id": "rede-2026-11-06-4ano",
+      "nome": "Simulado 06/11/2026 - Português e Matemática",
+      "ano": "4º ano",
+      "data": "2026-11-06",
+      "versao": 2,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-11-06-4ano.pdf",
+      "descricao": "1ª quinzena do 4º bimestre. Prioriza os descritores que ficaram abaixo de 60% no simulado de 23/10: D12, D11, translineação, problemas de comparar (D19), D20, D23, D24, D27 e D28.",
+      "questoes": [
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D2",
+          "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D1",
+          "hab": "Localizar informações explícitas em um texto."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D7",
+          "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D8",
+          "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "SIL",
+          "hab": "Separar corretamente as palavras no fim da linha (translineação) — GO-EF35LP37."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "CV",
+          "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo — EF04LP06."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D17",
+          "hab": "Calcular o resultado de uma adição ou subtração de números naturais."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D18",
+          "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D10",
+          "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        }
+      ]
     },
     {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
+      "id": "rede-2026-11-13-5ano-sim01",
+      "nome": "Simulado 01 SAEGO Alfa - Português e Matemática",
+      "ano": "5º ano",
+      "data": "2026-11-13",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-11-13-5ano-simulado01.pdf",
+      "descricao": "Preparatório SAEGO Alfa (24 e 25/11). 25 questões de Língua Portuguesa (D1 a D15) e 25 de Matemática. Descritores da matriz SAEB do 5º ano.",
+      "questoes": [
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D13",
+          "hab": "Identificar efeitos de ironia ou humor em textos variados."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D10",
+          "hab": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D2",
+          "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D7",
+          "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D8",
+          "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D2",
+          "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D6",
+          "hab": "Identificar o tema de um texto."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D1",
+          "hab": "Localizar informações explícitas em um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D6",
+          "hab": "Identificar o tema de um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D15",
+          "hab": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D1",
+          "hab": "Localizar informações explícitas em um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D26",
+          "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D9",
+          "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D1",
+          "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D7",
+          "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D13",
+          "hab": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D14",
+          "hab": "Identificar a localização de números naturais na reta numérica."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D16",
+          "hab": "Reconhecer a composição e a decomposição de números naturais em sua forma polinomial."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D5",
+          "hab": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro e da área em ampliação e/ou redução de figuras em malhas quadriculadas."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D18",
+          "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D25",
+          "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D2",
+          "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D3",
+          "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D12",
+          "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D11",
+          "hab": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D8",
+          "hab": "Estabelecer relações entre unidades de medida de tempo."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D10",
+          "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        }
+      ]
     },
     {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D2",
-     "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+      "id": "rede-2026-11-17-5anoB-lp",
+      "nome": "Simulado 5º Ano B (Prof. Vicente) - Língua Portuguesa",
+      "ano": "5º ano",
+      "data": "2026-11-17",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-11-17-5anoB-portugues.pdf",
+      "descricao": "Simulado avaliativo do Prof. Vicente Amorim para o 5º Ano B. 40 questões de Língua Portuguesa: leitura (descritores SAEB) e conhecimentos linguísticos (habilidades do DC-GO).",
+      "questoes": [
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D2",
+          "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP23",
+          "hab": "Ler poemas e outros textos versificados, observando rimas, versos e estrofes (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D13",
+          "hab": "Identificar efeitos de ironia ou humor em textos variados."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "CLASSES",
+          "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP29",
+          "hab": "Identificar, em narrativas, cenário, personagem central, conflito gerador e resolução (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "CLASSES",
+          "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D13",
+          "hab": "Identificar efeitos de ironia ou humor em textos variados."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP24",
+          "hab": "Identificar funções do texto dramático e sua organização: falas das personagens e rubricas (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP05",
+          "hab": "Compreender o uso dos verbos (tempos e modos) nos textos da vida cotidiana (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP06",
+          "hab": "Flexionar adequadamente os verbos em concordância com o sujeito da oração (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP03",
+          "hab": "Identificar as sílabas das palavras, reconhecendo a sílaba tônica (DC-GO)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP03",
+          "hab": "Identificar as sílabas das palavras, reconhecendo a sílaba tônica (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP14",
+          "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP14",
+          "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP14",
+          "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "EF35LP14",
+          "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "CLASSES",
+          "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP01",
+          "hab": "Grafar palavras de acordo com as regras de ortografia (DC-GO)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "EF05LP01",
+          "hab": "Grafar palavras de acordo com as regras de ortografia (DC-GO)."
+        }
+      ]
     },
     {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
+      "id": "rede-2026-11-17-5anoB-mat",
+      "nome": "Simulado 5º Ano B (Prof. Vicente) - Matemática",
+      "ano": "5º ano",
+      "data": "2026-11-17",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-11-17-5anoB-matematica.pdf",
+      "descricao": "Simulado avaliativo do Prof. Vicente Amorim para o 5º Ano B. 40 questões de Matemática (descritores SAEB e habilidades do DC-GO).",
+      "questoes": [
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D13",
+          "hab": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D15",
+          "hab": "Reconhecer a decomposição de números naturais nas suas diversas ordens."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D14",
+          "hab": "Identificar a localização de números naturais na reta numérica."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D1",
+          "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D7",
+          "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D26",
+          "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D26",
+          "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "EF05MA23",
+          "hab": "Determinar a probabilidade de ocorrência de um resultado em eventos aleatórios (DC-GO)."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "EF05MA10",
+          "hab": "Reconhecer que a relação de igualdade se mantém ao adicionar, subtrair, multiplicar ou dividir os dois membros (DC-GO)."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "EF05MA11",
+          "hab": "Resolver problemas cuja conversão em sentença matemática seja uma igualdade com um termo desconhecido (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D1",
+          "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D12",
+          "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D11",
+          "hab": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "EF05MA21",
+          "hab": "Reconhecer volume como grandeza associada a sólidos geométricos e medi-lo (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D5",
+          "hab": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro e da área em ampliação e/ou redução de figuras em malhas quadriculadas."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D2",
+          "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D9",
+          "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D2",
+          "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D3",
+          "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D3",
+          "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D2",
+          "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D25",
+          "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "SEQ",
+          "hab": "Identificar a regularidade de uma sequência de figuras e determinar os próximos termos."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "LOGICA",
+          "hab": "Resolver problemas de raciocínio lógico a partir de informações dadas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "EF05MA05",
+          "hab": "Comparar e ordenar números racionais na representação decimal (DC-GO)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D7",
+          "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "EF05MA09",
+          "hab": "Resolver problemas simples de contagem (combinações) (DC-GO)."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        }
+      ]
     },
     {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+      "id": "rede-2026-11-18-4ano-sim2",
+      "nome": "Simulado 2 (4º bimestre) - Português e Matemática",
+      "ano": "4º ano",
+      "data": "2026-11-18",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-11-18-4ano-simulado2.pdf",
+      "descricao": "2ª quinzena do 4º bimestre (apostila de 09 a 19/11/2026). 15 questões de Língua Portuguesa (lenda e conto popular, fato e opinião, advérbios, concordância e translineação) e 15 de Matemática (subtração com reserva, sistema monetário, frações, tabela e gráfico).",
+      "questoes": [
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D1",
+          "hab": "Localizar informações explícitas em um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D7",
+          "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D7",
+          "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "CV",
+          "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "CV",
+          "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "SIL",
+          "hab": "Separar corretamente as palavras no fim da linha (translineação) — GO-EF04LP."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D17",
+          "hab": "Calcular o resultado de uma adição ou subtração de números naturais."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D18",
+          "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        }
+      ]
     },
     {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D1",
-     "hab": "Localizar informações explícitas em um texto."
+      "id": "rede-2026-12-04-5ano-cie-geo-hist",
+      "nome": "Avaliação 4º bimestre - Ciências, Geografia e História",
+      "ano": "5º ano",
+      "data": "2026-12-04",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-12-04-5ano-cie-geo-hist.pdf",
+      "descricao": "Avaliação unificada do 4º bimestre para o 5º ano, com uma única folha de respostas: Ciências (questões 1 a 10), Geografia (11 a 20) e História (21 a 30). 30 questões.",
+      "questoes": [
+        {
+          "gab": "B",
+          "disc": "Ciências",
+          "desc": "EF05CI01",
+          "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
+        },
+        {
+          "gab": "C",
+          "disc": "Ciências",
+          "desc": "EF05CI02-A",
+          "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF05CI01",
+          "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
+        },
+        {
+          "gab": "D",
+          "disc": "Ciências",
+          "desc": "EF05CI02-A",
+          "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF05CI03",
+          "hab": "Justificar a importância da cobertura vegetal para o ciclo da água, a conservação dos solos e dos cursos de água."
+        },
+        {
+          "gab": "B",
+          "disc": "Ciências",
+          "desc": "EF05CI02-B",
+          "hab": "Aplicar os conhecimentos sobre as mudanças de estado físico da água para explicar o ciclo hidrológico."
+        },
+        {
+          "gab": "B",
+          "disc": "Ciências",
+          "desc": "EF05CI02-D",
+          "hab": "Analisar as implicações do ciclo hidrológico na agricultura, no clima, na geração de energia elétrica e no provimento de água potável."
+        },
+        {
+          "gab": "C",
+          "disc": "Ciências",
+          "desc": "EF05CI17",
+          "hab": "Reconhecer que a água é indispensável à vida, estudando suas funções no organismo dos seres vivos."
+        },
+        {
+          "gab": "D",
+          "disc": "Ciências",
+          "desc": "EF05CI04",
+          "hab": "Identificar os principais usos da água e propor formas sustentáveis de utilização desse recurso."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF05CI05-B",
+          "hab": "Reconhecer as formas de descarte, reutilização e reciclagem de materiais consumidos no dia a dia."
+        },
+        {
+          "gab": "A",
+          "disc": "Geografia",
+          "desc": "EF05GE10-A",
+          "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF05GE10-A",
+          "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
+        },
+        {
+          "gab": "A",
+          "disc": "Geografia",
+          "desc": "EF05GE10-B",
+          "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF05GE10-B",
+          "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+        },
+        {
+          "gab": "C",
+          "disc": "Geografia",
+          "desc": "EF05GE11-A",
+          "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
+        },
+        {
+          "gab": "D",
+          "disc": "Geografia",
+          "desc": "EF05GE10-B",
+          "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+        },
+        {
+          "gab": "A",
+          "disc": "Geografia",
+          "desc": "EF05GE10-B",
+          "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
+        },
+        {
+          "gab": "C",
+          "disc": "Geografia",
+          "desc": "EF05GE11-B",
+          "hab": "Propor soluções, inclusive tecnológicas, para problemas socioambientais da comunidade."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF05GE11-A",
+          "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
+        },
+        {
+          "gab": "D",
+          "disc": "Geografia",
+          "desc": "EF05GE12-A",
+          "hab": "Identificar órgãos do poder público, entidades da sociedade civil e da iniciativa privada que buscam melhorar a qualidade de vida."
+        },
+        {
+          "gab": "C",
+          "disc": "História",
+          "desc": "EF05HI10",
+          "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+        },
+        {
+          "gab": "D",
+          "disc": "História",
+          "desc": "EF05HI10",
+          "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "EF05HI10",
+          "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+        },
+        {
+          "gab": "B",
+          "disc": "História",
+          "desc": "EF05HI10",
+          "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "GO-EF05HI10-A",
+          "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+        },
+        {
+          "gab": "D",
+          "disc": "História",
+          "desc": "GO-EF05HI10-A",
+          "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+        },
+        {
+          "gab": "B",
+          "disc": "História",
+          "desc": "GO-EF05HI10-A",
+          "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "GO-EF05HI10-B",
+          "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
+        },
+        {
+          "gab": "B",
+          "disc": "História",
+          "desc": "GO-EF05HI10-B",
+          "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
+        },
+        {
+          "gab": "C",
+          "disc": "História",
+          "desc": "GO-EF05HI10-B",
+          "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
+        }
+      ]
     },
     {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+      "id": "rede-2026-12-07-4ano-sim3",
+      "nome": "Simulado 3 (4º bimestre) - Português e Matemática",
+      "ano": "4º ano",
+      "data": "2026-12-07",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-12-07-4ano-simulado3.pdf",
+      "descricao": "2ª quinzena do 4º bimestre (roteiro de 23/11 a 04/12/2026; aplicado em 07/12/2026). 20 questões de Língua Portuguesa (tirinha, conto popular, cartaz, textos informativo e relato, bilhete, texto dramático; D1 a D15, concordância nominal e discurso indireto) e 20 de Matemática (frações, décimos e centésimos, reta numérica, sistema monetário, tabela, gráfico, horas, mapa, operações e área), com imagens.",
+      "questoes": [
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D13",
+          "hab": "Identificar efeitos de ironia ou humor em textos variados."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D1",
+          "hab": "Localizar informações explícitas em um texto."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D3",
+          "hab": "Inferir o sentido de uma palavra ou expressão."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D7",
+          "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D8",
+          "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D2",
+          "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D14",
+          "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D4",
+          "hab": "Inferir uma informação implícita em um texto."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D6",
+          "hab": "Identificar o tema de um texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D9",
+          "hab": "Identificar a finalidade de textos de diferentes gêneros."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D5",
+          "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "D11",
+          "hab": "Distinguir um fato da opinião relativa a esse fato."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "D12",
+          "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D15",
+          "hab": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "D8",
+          "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
+        },
+        {
+          "gab": "D",
+          "disc": "Língua Portuguesa",
+          "desc": "D10",
+          "hab": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto."
+        },
+        {
+          "gab": "B",
+          "disc": "Língua Portuguesa",
+          "desc": "CN",
+          "hab": "Concordância nominal: concordância entre artigo, substantivo e adjetivo (EF04LP07)."
+        },
+        {
+          "gab": "A",
+          "disc": "Língua Portuguesa",
+          "desc": "DI",
+          "hab": "Discurso direto e indireto: verbos de enunciação e estrutura da frase (EF35LP30-A)."
+        },
+        {
+          "gab": "C",
+          "disc": "Língua Portuguesa",
+          "desc": "TD",
+          "hab": "Identificar, em textos dramáticos, marcadores das falas das personagens e de cena (EF04LP27)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D24",
+          "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D22",
+          "hab": "Identificar a localização de números racionais representados na forma decimal na reta numérica."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D21",
+          "hab": "Identificar diferentes representações de um mesmo número racional."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D10",
+          "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D25",
+          "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D28",
+          "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D9",
+          "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
+        },
+        {
+          "gab": "C",
+          "disc": "Matemática",
+          "desc": "D1",
+          "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
+        },
+        {
+          "gab": "B",
+          "disc": "Matemática",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "A",
+          "disc": "Matemática",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D18",
+          "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
+        },
+        {
+          "gab": "D",
+          "disc": "Matemática",
+          "desc": "D12",
+          "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
+        }
+      ]
     },
     {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D7",
-     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D8",
-     "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "SIL",
-     "hab": "Separar corretamente as palavras no fim da linha (translineação) — GO-EF35LP37."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "CV",
-     "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo — EF04LP06."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D17",
-     "hab": "Calcular o resultado de uma adição ou subtração de números naturais."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D18",
-     "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D10",
-     "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
+      "id": "rede-2026-12-08-4ano-cie-geo-his-emp",
+      "nome": "Simulado 4º bimestre - Ciências, Geografia, História e Empreendedorismo",
+      "ano": "4º ano",
+      "data": "2026-12-08",
+      "versao": 1,
+      "alts": 4,
+      "folha": "compacta",
+      "pdf": "simulados/2026-12-08-4ano-cie-geo-his-emp.pdf",
+      "descricao": "Simulado do 4º bimestre com uma única folha de respostas: Ciências (questões 1 a 10: sombras e gnômon, bússola, rotação e translação, fases da Lua, eclipse, calendários), Geografia (11 a 20: tipos e elementos do mapa, pontos cardeais e colaterais, paisagens, Cerrado, turismo em Goiás), História (21 a 30: ocupação de Goiás, grandes navegações, abolição, imigração, quilombolas, Brasília e migrações) e Empreendedorismo (31 a 40: troco, quanto sobra, parcelado x à vista, desconto, cédulas e moedas, tabela de vendas, comparação de preços e consumo consciente). 40 questões, com imagens.",
+      "questoes": [
+        {
+          "gab": "C",
+          "disc": "Ciências",
+          "desc": "EF04CI09",
+          "hab": "Identificar os pontos cardeais, com base no registro de diferentes posições relativas do Sol e da sombra de uma vara (gnômon)."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF04CI09-A",
+          "hab": "Verificar as formas variadas das sombras de objetos, em diferentes horários do dia, relacionando-as ao movimento da Terra em relação ao Sol."
+        },
+        {
+          "gab": "D",
+          "disc": "Ciências",
+          "desc": "EF04CI10",
+          "hab": "Comparar as indicações dos pontos cardeais resultantes da observação das sombras de uma vara (gnômon) com aquelas obtidas por meio de uma bússola."
+        },
+        {
+          "gab": "B",
+          "disc": "Ciências",
+          "desc": "EF04CI11-B",
+          "hab": "Explicar e descrever os movimentos da Terra e sua influência no cotidiano."
+        },
+        {
+          "gab": "B",
+          "disc": "Ciências",
+          "desc": "EF04CI11-B",
+          "hab": "Explicar e descrever os movimentos da Terra e sua influência no cotidiano."
+        },
+        {
+          "gab": "D",
+          "disc": "Ciências",
+          "desc": "EF04CI11-A",
+          "hab": "Identificar as fases da Lua, destacando sua influência no cotidiano."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF04CI11-C",
+          "hab": "Relacionar os movimentos cíclicos da Lua e da Terra a períodos de tempo regulares e à construção de calendários em diferentes culturas."
+        },
+        {
+          "gab": "C",
+          "disc": "Ciências",
+          "desc": "EF04CI11-A",
+          "hab": "Identificar as fases da Lua, destacando sua influência no cotidiano."
+        },
+        {
+          "gab": "A",
+          "disc": "Ciências",
+          "desc": "EF04CI11-B",
+          "hab": "Explicar e descrever os movimentos da Terra e sua influência no cotidiano."
+        },
+        {
+          "gab": "D",
+          "disc": "Ciências",
+          "desc": "EF04CI11-C",
+          "hab": "Relacionar os movimentos cíclicos da Lua e da Terra a períodos de tempo regulares e à construção de calendários em diferentes culturas."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF04GE10-A",
+          "hab": "Conhecer e comparar os diferentes tipos de mapas, identificando seus elementos, características e finalidades."
+        },
+        {
+          "gab": "C",
+          "disc": "Geografia",
+          "desc": "EF04GE10-A",
+          "hab": "Conhecer e comparar os diferentes tipos de mapas, identificando seus elementos, características e finalidades."
+        },
+        {
+          "gab": "A",
+          "disc": "Geografia",
+          "desc": "EF04GE09",
+          "hab": "Utilizar as direções cardeais na localização de componentes físicos e humanos nos espaços rurais e urbanos."
+        },
+        {
+          "gab": "D",
+          "disc": "Geografia",
+          "desc": "EF04GE09",
+          "hab": "Utilizar as direções cardeais na localização de componentes físicos e humanos nos espaços rurais e urbanos."
+        },
+        {
+          "gab": "D",
+          "disc": "Geografia",
+          "desc": "EF04GE10-B",
+          "hab": "Conhecer o mapa do Brasil e de Goiás, com seus municípios."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF04GE11-A",
+          "hab": "Identificar as características das paisagens naturais e das paisagens antrópicas nos municípios goianos."
+        },
+        {
+          "gab": "C",
+          "disc": "Geografia",
+          "desc": "EF04GE11-B",
+          "hab": "Reconhecer a ação humana no processo de conservação ou de degradação das paisagens."
+        },
+        {
+          "gab": "A",
+          "disc": "Geografia",
+          "desc": "EF04GE11-D",
+          "hab": "Identificar os recursos naturais do estado de Goiás, Bioma Cerrado, e a importância de sua preservação e conservação."
+        },
+        {
+          "gab": "C",
+          "disc": "Geografia",
+          "desc": "EF04GE11-B",
+          "hab": "Reconhecer a ação humana no processo de conservação ou de degradação das paisagens."
+        },
+        {
+          "gab": "B",
+          "disc": "Geografia",
+          "desc": "EF04GE11-C",
+          "hab": "Identificar os pontos turísticos do estado de Goiás e reconhecer sua importância para a economia local, a cultura e a qualidade de vida."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "GO-EF04HI10-B",
+          "hab": "Conhecer os processos de ocupação do território goiano no período colonial, relacionando-os à formação da sociedade brasileira."
+        },
+        {
+          "gab": "D",
+          "disc": "História",
+          "desc": "GO-EF04HI10-B",
+          "hab": "Conhecer os processos de ocupação do território goiano no período colonial, relacionando-os à formação da sociedade brasileira."
+        },
+        {
+          "gab": "B",
+          "disc": "História",
+          "desc": "GO-EF04HI10-B",
+          "hab": "Conhecer os processos de ocupação do território goiano no período colonial, relacionando-os à formação da sociedade brasileira."
+        },
+        {
+          "gab": "C",
+          "disc": "História",
+          "desc": "EF04HI10",
+          "hab": "Analisar diferentes fluxos populacionais e suas contribuições para a formação da sociedade brasileira."
+        },
+        {
+          "gab": "C",
+          "disc": "História",
+          "desc": "EF04HI10",
+          "hab": "Analisar diferentes fluxos populacionais e suas contribuições para a formação da sociedade brasileira."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "GO-EF04HI11-A",
+          "hab": "Identificar os processos de imigração europeia (séc. XIX) e o processo abolicionista, relacionando-os à ocupação do território goiano e à formação do povo brasileiro."
+        },
+        {
+          "gab": "D",
+          "disc": "História",
+          "desc": "GO-EF04HI11-A",
+          "hab": "Identificar os processos de imigração europeia (séc. XIX) e o processo abolicionista, relacionando-os à ocupação do território goiano e à formação do povo brasileiro."
+        },
+        {
+          "gab": "B",
+          "disc": "História",
+          "desc": "GO-EF04HI11-A",
+          "hab": "Identificar os processos de imigração europeia (séc. XIX) e o processo abolicionista, relacionando-os à ocupação do território goiano e à formação do povo brasileiro."
+        },
+        {
+          "gab": "D",
+          "disc": "História",
+          "desc": "GO-EF04HI11-B",
+          "hab": "Compreender a construção de Brasília e seus desdobramentos no fluxo migratório e na organização do território goiano."
+        },
+        {
+          "gab": "A",
+          "disc": "História",
+          "desc": "EF04HI11",
+          "hab": "Analisar, na sociedade em que vive, a existência ou não de mudanças associadas à migração."
+        },
+        {
+          "gab": "D",
+          "disc": "Empreendedorismo",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro (troco, parcelas, acréscimo, desconto)."
+        },
+        {
+          "gab": "B",
+          "disc": "Empreendedorismo",
+          "desc": "D19",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
+        },
+        {
+          "gab": "C",
+          "disc": "Empreendedorismo",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro (troco, parcelas, acréscimo, desconto)."
+        },
+        {
+          "gab": "A",
+          "disc": "Empreendedorismo",
+          "desc": "D20",
+          "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
+        },
+        {
+          "gab": "B",
+          "disc": "Empreendedorismo",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro (troco, parcelas, acréscimo, desconto)."
+        },
+        {
+          "gab": "D",
+          "disc": "Empreendedorismo",
+          "desc": "D23",
+          "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro (troco, parcelas, acréscimo, desconto)."
+        },
+        {
+          "gab": "B",
+          "disc": "Empreendedorismo",
+          "desc": "D10",
+          "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
+        },
+        {
+          "gab": "A",
+          "disc": "Empreendedorismo",
+          "desc": "D27",
+          "hab": "Ler informações e dados apresentados em tabelas."
+        },
+        {
+          "gab": "C",
+          "disc": "Empreendedorismo",
+          "desc": "D22",
+          "hab": "Comparar e ordenar números racionais na representação decimal (preços)."
+        },
+        {
+          "gab": "C",
+          "disc": "Empreendedorismo",
+          "desc": "EF04MA25-C",
+          "hab": "Resolver problemas de compra e venda e formas de pagamento, enfatizando o consumo ético, consciente e responsável (EF04MA25-C)."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "rede-2026-11-13-5ano-sim01",
-   "nome": "Simulado 01 SAEGO Alfa - Português e Matemática",
-   "ano": "5º ano",
-   "data": "2026-11-13",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-11-13-5ano-simulado01.pdf",
-   "descricao": "Preparatório SAEGO Alfa (24 e 25/11). 25 questões de Língua Portuguesa (D1 a D15) e 25 de Matemática. Descritores da matriz SAEB do 5º ano.",
-   "questoes": [
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D13",
-     "hab": "Identificar efeitos de ironia ou humor em textos variados."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D10",
-     "hab": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D2",
-     "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D7",
-     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D8",
-     "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D2",
-     "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D6",
-     "hab": "Identificar o tema de um texto."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D1",
-     "hab": "Localizar informações explícitas em um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D6",
-     "hab": "Identificar o tema de um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D15",
-     "hab": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D1",
-     "hab": "Localizar informações explícitas em um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D26",
-     "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D9",
-     "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D1",
-     "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D7",
-     "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D13",
-     "hab": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D14",
-     "hab": "Identificar a localização de números naturais na reta numérica."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D16",
-     "hab": "Reconhecer a composição e a decomposição de números naturais em sua forma polinomial."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D5",
-     "hab": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro e da área em ampliação e/ou redução de figuras em malhas quadriculadas."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D18",
-     "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D25",
-     "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D2",
-     "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D3",
-     "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D12",
-     "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D11",
-     "hab": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D8",
-     "hab": "Estabelecer relações entre unidades de medida de tempo."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D10",
-     "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-11-17-5anoB-lp",
-   "nome": "Simulado 5º Ano B (Prof. Vicente) - Língua Portuguesa",
-   "ano": "5º ano",
-   "data": "2026-11-17",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-11-17-5anoB-portugues.pdf",
-   "descricao": "Simulado avaliativo do Prof. Vicente Amorim para o 5º Ano B. 40 questões de Língua Portuguesa: leitura (descritores SAEB) e conhecimentos linguísticos (habilidades do DC-GO).",
-   "questoes": [
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D2",
-     "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP23",
-     "hab": "Ler poemas e outros textos versificados, observando rimas, versos e estrofes (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D13",
-     "hab": "Identificar efeitos de ironia ou humor em textos variados."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "CLASSES",
-     "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP29",
-     "hab": "Identificar, em narrativas, cenário, personagem central, conflito gerador e resolução (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "CLASSES",
-     "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D13",
-     "hab": "Identificar efeitos de ironia ou humor em textos variados."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP24",
-     "hab": "Identificar funções do texto dramático e sua organização: falas das personagens e rubricas (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP05",
-     "hab": "Compreender o uso dos verbos (tempos e modos) nos textos da vida cotidiana (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP06",
-     "hab": "Flexionar adequadamente os verbos em concordância com o sujeito da oração (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP03",
-     "hab": "Identificar as sílabas das palavras, reconhecendo a sílaba tônica (DC-GO)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP03",
-     "hab": "Identificar as sílabas das palavras, reconhecendo a sílaba tônica (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP14",
-     "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP14",
-     "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP14",
-     "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "EF35LP14",
-     "hab": "Identificar e usar pronomes pessoais, possessivos, demonstrativos e de tratamento (DC-GO)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "CLASSES",
-     "hab": "Classes de palavras: identificar substantivos, adjetivos, verbos e artigos (DC-GO EF03LP08 e EF03LP09)."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP01",
-     "hab": "Grafar palavras de acordo com as regras de ortografia (DC-GO)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "EF05LP01",
-     "hab": "Grafar palavras de acordo com as regras de ortografia (DC-GO)."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-11-17-5anoB-mat",
-   "nome": "Simulado 5º Ano B (Prof. Vicente) - Matemática",
-   "ano": "5º ano",
-   "data": "2026-11-17",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-11-17-5anoB-matematica.pdf",
-   "descricao": "Simulado avaliativo do Prof. Vicente Amorim para o 5º Ano B. 40 questões de Matemática (descritores SAEB e habilidades do DC-GO).",
-   "questoes": [
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D13",
-     "hab": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D15",
-     "hab": "Reconhecer a decomposição de números naturais nas suas diversas ordens."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D14",
-     "hab": "Identificar a localização de números naturais na reta numérica."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D1",
-     "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D7",
-     "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D26",
-     "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D26",
-     "hab": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "EF05MA23",
-     "hab": "Determinar a probabilidade de ocorrência de um resultado em eventos aleatórios (DC-GO)."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "EF05MA10",
-     "hab": "Reconhecer que a relação de igualdade se mantém ao adicionar, subtrair, multiplicar ou dividir os dois membros (DC-GO)."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "EF05MA11",
-     "hab": "Resolver problemas cuja conversão em sentença matemática seja uma igualdade com um termo desconhecido (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D1",
-     "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D12",
-     "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D11",
-     "hab": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "EF05MA21",
-     "hab": "Reconhecer volume como grandeza associada a sólidos geométricos e medi-lo (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D5",
-     "hab": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro e da área em ampliação e/ou redução de figuras em malhas quadriculadas."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D2",
-     "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D9",
-     "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D2",
-     "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D3",
-     "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D3",
-     "hab": "Identificar propriedades comuns e diferenças entre polígonos, usando como critérios o número de lados e os tipos de ângulos."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D2",
-     "hab": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D25",
-     "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "SEQ",
-     "hab": "Identificar a regularidade de uma sequência de figuras e determinar os próximos termos."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "LOGICA",
-     "hab": "Resolver problemas de raciocínio lógico a partir de informações dadas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "EF05MA05",
-     "hab": "Comparar e ordenar números racionais na representação decimal (DC-GO)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D7",
-     "hab": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, L/mL."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "EF05MA09",
-     "hab": "Resolver problemas simples de contagem (combinações) (DC-GO)."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-11-18-4ano-sim2",
-   "nome": "Simulado 2 (4º bimestre) - Português e Matemática",
-   "ano": "4º ano",
-   "data": "2026-11-18",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-11-18-4ano-simulado2.pdf",
-   "descricao": "2ª quinzena do 4º bimestre (apostila de 09 a 19/11/2026). 15 questões de Língua Portuguesa (lenda e conto popular, fato e opinião, advérbios, concordância e translineação) e 15 de Matemática (subtração com reserva, sistema monetário, frações, tabela e gráfico).",
-   "questoes": [
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D1",
-     "hab": "Localizar informações explícitas em um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D7",
-     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D7",
-     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "CV",
-     "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "CV",
-     "hab": "Identificar e usar a concordância entre substantivo ou pronome pessoal e verbo (concordância verbal) e entre substantivo e adjetivo (concordância nominal)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "SIL",
-     "hab": "Separar corretamente as palavras no fim da linha (translineação) — GO-EF04LP."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D17",
-     "hab": "Calcular o resultado de uma adição ou subtração de números naturais."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D18",
-     "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-12-04-5ano-cie-geo-hist",
-   "nome": "Avaliação 4º bimestre - Ciências, Geografia e História",
-   "ano": "5º ano",
-   "data": "2026-12-04",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-12-04-5ano-cie-geo-hist.pdf",
-   "descricao": "Avaliação unificada do 4º bimestre para o 5º ano, com uma única folha de respostas: Ciências (questões 1 a 10), Geografia (11 a 20) e História (21 a 30). 30 questões.",
-   "questoes": [
-    {
-     "gab": "B",
-     "disc": "Ciências",
-     "desc": "EF05CI01",
-     "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
-    },
-    {
-     "gab": "C",
-     "disc": "Ciências",
-     "desc": "EF05CI02-A",
-     "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
-    },
-    {
-     "gab": "A",
-     "disc": "Ciências",
-     "desc": "EF05CI01",
-     "hab": "Explorar fenômenos do cotidiano que evidenciam propriedades físicas dos materiais (densidade, condutibilidade térmica, magnetismo, solubilidade etc.)."
-    },
-    {
-     "gab": "D",
-     "disc": "Ciências",
-     "desc": "EF05CI02-A",
-     "hab": "Observar a água em diferentes estados físicos e reconhecer suas mudanças em situações do cotidiano."
-    },
-    {
-     "gab": "A",
-     "disc": "Ciências",
-     "desc": "EF05CI03",
-     "hab": "Justificar a importância da cobertura vegetal para o ciclo da água, a conservação dos solos e dos cursos de água."
-    },
-    {
-     "gab": "B",
-     "disc": "Ciências",
-     "desc": "EF05CI02-B",
-     "hab": "Aplicar os conhecimentos sobre as mudanças de estado físico da água para explicar o ciclo hidrológico."
-    },
-    {
-     "gab": "B",
-     "disc": "Ciências",
-     "desc": "EF05CI02-D",
-     "hab": "Analisar as implicações do ciclo hidrológico na agricultura, no clima, na geração de energia elétrica e no provimento de água potável."
-    },
-    {
-     "gab": "C",
-     "disc": "Ciências",
-     "desc": "EF05CI17",
-     "hab": "Reconhecer que a água é indispensável à vida, estudando suas funções no organismo dos seres vivos."
-    },
-    {
-     "gab": "D",
-     "disc": "Ciências",
-     "desc": "EF05CI04",
-     "hab": "Identificar os principais usos da água e propor formas sustentáveis de utilização desse recurso."
-    },
-    {
-     "gab": "A",
-     "disc": "Ciências",
-     "desc": "EF05CI05-B",
-     "hab": "Reconhecer as formas de descarte, reutilização e reciclagem de materiais consumidos no dia a dia."
-    },
-    {
-     "gab": "A",
-     "disc": "Geografia",
-     "desc": "EF05GE10-A",
-     "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
-    },
-    {
-     "gab": "B",
-     "disc": "Geografia",
-     "desc": "EF05GE10-A",
-     "hab": "Identificar e compreender aspectos de qualidade ambiental em diferentes espaços e a importância de hábitos sustentáveis."
-    },
-    {
-     "gab": "A",
-     "disc": "Geografia",
-     "desc": "EF05GE10-B",
-     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
-    },
-    {
-     "gab": "B",
-     "disc": "Geografia",
-     "desc": "EF05GE10-B",
-     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
-    },
-    {
-     "gab": "C",
-     "disc": "Geografia",
-     "desc": "EF05GE11-A",
-     "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
-    },
-    {
-     "gab": "D",
-     "disc": "Geografia",
-     "desc": "EF05GE10-B",
-     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
-    },
-    {
-     "gab": "A",
-     "disc": "Geografia",
-     "desc": "EF05GE10-B",
-     "hab": "Reconhecer e comparar as causas e formas de poluição da água nas bacias hidrográficas do estado de Goiás."
-    },
-    {
-     "gab": "C",
-     "disc": "Geografia",
-     "desc": "EF05GE11-B",
-     "hab": "Propor soluções, inclusive tecnológicas, para problemas socioambientais da comunidade."
-    },
-    {
-     "gab": "B",
-     "disc": "Geografia",
-     "desc": "EF05GE11-A",
-     "hab": "Identificar, descrever e analisar problemas socioambientais do entorno da escola e das residências (lixões, indústrias poluentes etc.)."
-    },
-    {
-     "gab": "D",
-     "disc": "Geografia",
-     "desc": "EF05GE12-A",
-     "hab": "Identificar órgãos do poder público, entidades da sociedade civil e da iniciativa privada que buscam melhorar a qualidade de vida."
-    },
-    {
-     "gab": "C",
-     "disc": "História",
-     "desc": "EF05HI10",
-     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
-    },
-    {
-     "gab": "D",
-     "disc": "História",
-     "desc": "EF05HI10",
-     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
-    },
-    {
-     "gab": "A",
-     "disc": "História",
-     "desc": "EF05HI10",
-     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
-    },
-    {
-     "gab": "B",
-     "disc": "História",
-     "desc": "EF05HI10",
-     "hab": "Inventariar os patrimônios materiais e imateriais da humanidade e analisar mudanças e permanências desses patrimônios ao longo do tempo."
-    },
-    {
-     "gab": "A",
-     "disc": "História",
-     "desc": "GO-EF05HI10-A",
-     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
-    },
-    {
-     "gab": "D",
-     "disc": "História",
-     "desc": "GO-EF05HI10-A",
-     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
-    },
-    {
-     "gab": "B",
-     "disc": "História",
-     "desc": "GO-EF05HI10-A",
-     "hab": "Identificar os patrimônios materiais e imateriais de sua região, com ênfase na Cidade de Goiás, Patrimônio Mundial da Humanidade."
-    },
-    {
-     "gab": "A",
-     "disc": "História",
-     "desc": "GO-EF05HI10-B",
-     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
-    },
-    {
-     "gab": "B",
-     "disc": "História",
-     "desc": "GO-EF05HI10-B",
-     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
-    },
-    {
-     "gab": "C",
-     "disc": "História",
-     "desc": "GO-EF05HI10-B",
-     "hab": "Conhecer e debater sobre os patrimônios culturais, identificando a representatividade dos diferentes grupos sociais."
-    }
-   ]
-  },
-  {
-   "id": "rede-2026-12-07-4ano-sim3",
-   "nome": "Simulado 3 (4º bimestre) - Português e Matemática",
-   "ano": "4º ano",
-   "data": "2026-12-07",
-   "versao": 1,
-   "alts": 4,
-   "folha": "compacta",
-   "pdf": "simulados/2026-12-07-4ano-simulado3.pdf",
-   "descricao": "2ª quinzena do 4º bimestre (roteiro de 23/11 a 04/12/2026; aplicado em 07/12/2026). 20 questões de Língua Portuguesa (tirinha, conto popular, cartaz, textos informativo e relato, bilhete, texto dramático; D1 a D15, concordância nominal e discurso indireto) e 20 de Matemática (frações, décimos e centésimos, reta numérica, sistema monetário, tabela, gráfico, horas, mapa, operações e área), com imagens.",
-   "questoes": [
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D13",
-     "hab": "Identificar efeitos de ironia ou humor em textos variados."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D1",
-     "hab": "Localizar informações explícitas em um texto."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D3",
-     "hab": "Inferir o sentido de uma palavra ou expressão."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D7",
-     "hab": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D8",
-     "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D2",
-     "hab": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D14",
-     "hab": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D4",
-     "hab": "Inferir uma informação implícita em um texto."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D6",
-     "hab": "Identificar o tema de um texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D9",
-     "hab": "Identificar a finalidade de textos de diferentes gêneros."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D5",
-     "hab": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "D11",
-     "hab": "Distinguir um fato da opinião relativa a esse fato."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "D12",
-     "hab": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D15",
-     "hab": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "D8",
-     "hab": "Estabelecer relação causa/consequência entre partes e elementos do texto."
-    },
-    {
-     "gab": "D",
-     "disc": "Língua Portuguesa",
-     "desc": "D10",
-     "hab": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto."
-    },
-    {
-     "gab": "B",
-     "disc": "Língua Portuguesa",
-     "desc": "CN",
-     "hab": "Concordância nominal: concordância entre artigo, substantivo e adjetivo (EF04LP07)."
-    },
-    {
-     "gab": "A",
-     "disc": "Língua Portuguesa",
-     "desc": "DI",
-     "hab": "Discurso direto e indireto: verbos de enunciação e estrutura da frase (EF35LP30-A)."
-    },
-    {
-     "gab": "C",
-     "disc": "Língua Portuguesa",
-     "desc": "TD",
-     "hab": "Identificar, em textos dramáticos, marcadores das falas das personagens e de cena (EF04LP27)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D24",
-     "hab": "Identificar fração como representação que pode estar associada a diferentes significados."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D22",
-     "hab": "Identificar a localização de números racionais representados na forma decimal na reta numérica."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D21",
-     "hab": "Identificar diferentes representações de um mesmo número racional."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D10",
-     "hab": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D23",
-     "hab": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D25",
-     "hab": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D27",
-     "hab": "Ler informações e dados apresentados em tabelas."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D28",
-     "hab": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas)."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D9",
-     "hab": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento."
-    },
-    {
-     "gab": "C",
-     "disc": "Matemática",
-     "desc": "D1",
-     "hab": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas."
-    },
-    {
-     "gab": "B",
-     "disc": "Matemática",
-     "desc": "D20",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão."
-    },
-    {
-     "gab": "A",
-     "disc": "Matemática",
-     "desc": "D19",
-     "hab": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D18",
-     "hab": "Calcular o resultado de uma multiplicação ou divisão de números naturais."
-    },
-    {
-     "gab": "D",
-     "disc": "Matemática",
-     "desc": "D12",
-     "hab": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas."
-    }
-   ]
-  }
- ],
- "removidos": [
-  "rede-2026-12-02-5ano-ciencias",
-  "rede-2026-12-03-5ano-geografia",
-  "rede-2026-12-03-5ano-historia"
- ]
+  ],
+  "removidos": [
+    "rede-2026-12-02-5ano-ciencias",
+    "rede-2026-12-03-5ano-geografia",
+    "rede-2026-12-03-5ano-historia"
+  ]
 }
